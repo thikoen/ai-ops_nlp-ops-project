@@ -1,0 +1,49 @@
+{
+  "concurrency": 1,
+  "requested_duration_seconds": 10,
+  "elapsed_seconds": 11.068,
+  "requests": 6,
+  "statuses": {
+    "200": 6
+  },
+  "labels": {
+    "constructive criticism": 3,
+    "agreement": 2,
+    "sarcasm": 1
+  },
+  "requests_per_second": 0.542,
+  "mean_response_seconds": 1.725,
+  "p95_response_seconds": 4.95,
+  "examples": [
+    {
+      "comment": "The proposal would be better if it included a clear budget and a deadline.",
+      "label": "constructive criticism",
+      "score": 0.610899806022644
+    },
+    {
+      "comment": "Please include the original study so readers can check the evidence.",
+      "label": "agreement",
+      "score": 0.4677971303462982
+    },
+    {
+      "comment": "The headline leaves out an important detail: this applies only on weekends.",
+      "label": "sarcasm",
+      "score": 0.5382948517799377
+    },
+    {
+      "comment": "Improving bus frequency would help more than another advertising campaign.",
+      "label": "agreement",
+      "score": 0.5477042198181152
+    },
+    {
+      "comment": "A useful idea, but the council should explain how maintenance will be funded.",
+      "label": "constructive criticism",
+      "score": 0.6569625735282898
+    },
+    {
+      "comment": "The article should compare prices per square metre instead of total rent.",
+      "label": "constructive criticism",
+      "score": 0.4947011172771454
+    }
+  ]
+}

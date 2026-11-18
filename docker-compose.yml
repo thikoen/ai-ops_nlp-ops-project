@@ -1,0 +1,41 @@
+services:
+  classifier-service:
+    build: .
+    environment:
+      MAX_BATCH_SIZE: ${MAX_BATCH_SIZE:-8}
+      BATCH_WINDOW_MS: ${BATCH_WINDOW_MS:-200}
+      MAX_QUEUE_SIZE: 64
+      TORCH_NUM_THREADS: 2
+      MODEL_BATCH_SIZE: 8
+    volumes:
+      - model-cache:/models
+    ports:
+      - "127.0.0.1:8080:8080"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8080/health')"]
+      interval: 10s
+      timeout: 5s
+      start_period: 10m
+      retries: 5
+
+  prometheus:
+    image: prom/prometheus:v3.7.3
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - prometheus-data:/prometheus
+    ports:
+      - "127.0.0.1:9090:9090"
+
+  grafana:
+    image: grafana/grafana:12.2.1
+    volumes:
+      - ./grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./grafana/dashboards:/var/lib/grafana/dashboards:ro
+      - grafana-data:/var/lib/grafana
+    ports:
+      - "127.0.0.1:3000:3000"
+
+volumes:
+  model-cache:
+  prometheus-data:
+  grafana-data:

@@ -1,0 +1,71 @@
+{
+  "concurrency": 8,
+  "requested_duration_seconds": 240,
+  "elapsed_seconds": 243.783,
+  "requests": 288,
+  "statuses": {
+    "200": 288
+  },
+  "labels": {
+    "constructive criticism": 49,
+    "agreement": 120,
+    "sarcasm": 20,
+    "angry rant": 45,
+    "personal experience": 54
+  },
+  "requests_per_second": 1.181,
+  "mean_response_seconds": 6.668,
+  "p95_response_seconds": 7.441,
+  "examples": [
+    {
+      "comment": "A useful idea, but the council should explain how maintenance will be funded.",
+      "label": "constructive criticism",
+      "score": 0.6569629907608032
+    },
+    {
+      "comment": "Please include the original study so readers can check the evidence.",
+      "label": "agreement",
+      "score": 0.46779757738113403
+    },
+    {
+      "comment": "The proposal would be better if it included a clear budget and a deadline.",
+      "label": "constructive criticism",
+      "score": 0.6108999848365784
+    },
+    {
+      "comment": "The headline leaves out an important detail: this applies only on weekends.",
+      "label": "sarcasm",
+      "score": 0.5382958650588989
+    },
+    {
+      "comment": "Improving bus frequency would help more than another advertising campaign.",
+      "label": "agreement",
+      "score": 0.5477033257484436
+    },
+    {
+      "comment": "The article should compare prices per square metre instead of total rent.",
+      "label": "constructive criticism",
+      "score": 0.4947015345096588
+    },
+    {
+      "comment": "I agree completely. This is a sensible decision and deserves support.",
+      "label": "agreement",
+      "score": 0.9748961925506592
+    },
+    {
+      "comment": "Well said! I support the new plan for safer pedestrian crossings.",
+      "label": "agreement",
+      "score": 0.9633294939994812
+    },
+    {
+      "comment": "Wonderful, another subscription. My wallet was getting far too heavy.",
+      "label": "agreement",
+      "score": 0.6258043050765991
+    },
+    {
+      "comment": "This is good news. I fully support the investment in public transport.",
+      "label": "agreement",
+      "score": 0.9306053519248962
+    }
+  ]
+}

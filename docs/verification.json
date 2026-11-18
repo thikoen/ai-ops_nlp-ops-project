@@ -1,0 +1,28 @@
+{
+  "checked_at": "2026-11-18T12:46:32.923856+00:00",
+  "environment": "GitHub Codespaces, 2 CPUs, 8 GB RAM; CPU inference",
+  "model": "facebook/bart-large-mnli",
+  "model_revision": "d7645e127eaf1aefc7862fd59a17a5aa8558b8ce",
+  "tests_passed": 9,
+  "ruff": "passed",
+  "real_http_requests": 294,
+  "http_errors": 0,
+  "batch_triggers": {
+    "window": 6,
+    "size": 36
+  },
+  "prometheus_target_up": true,
+  "dashboard_queries_verified": [
+    "Comments / second",
+    "Batches / minute",
+    "Average batch size",
+    "Queued comments",
+    "p95 model execution",
+    "p95 queue wait",
+    "Predicted labels",
+    "Batch triggers"
+  ],
+  "grafana_version": "12.2.1",
+  "batched_requests_per_second": 1.181,
+  "batched_p95_response_seconds": 7.441
+}
